@@ -10,6 +10,11 @@
     <header class="header">
         <div class="container header__container">
             <div class="header__title">TaskLite</div>
+            <nav class="tabs">
+                <a href="#" class="tab active">To Do</a>
+                <a href="#" class="tab">Kanban</a>
+                <a href="#" class="tab">Привычки</a>
+            </nav>
         </div>
     </header>
     <main class="container">
@@ -21,7 +26,7 @@
         <div class="toolbar">
             <input class="toolbar__search" type="text" placeholder="Поиск задач">
             <div class="tabs toolbar__tabs">
-                <button class="tabs__item" type="button">Все</button>
+                <button class="tabs__item tabs__item--active" type="button">Все</button>
                 <button class="tabs__item" type="button">Активные</button>
                 <button class="tabs__item" type="button">Завершённые</button>
             </div>
